@@ -192,9 +192,5 @@ npx chromatic --project-token=<your-project-token>
 MIT License - see LICENSE file for details
 
 ## 👨‍💻 Contact
-
-[Your Name] - [your.email@example.com]
-
----
-
-Built with ❤️ for the Design System Component Library hiring challenge.
+Harpal Rajput
+harpalsinghrajput@gmail.com
